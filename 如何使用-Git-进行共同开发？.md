@@ -30,7 +30,7 @@ git commit -m "描述你的更改" # 规定格式：合适的 emoji + 你的内�
 
 ```bash
 git push --set-upstream origin <new-branch-name> # 第一次在新分支提交
-git push #后续
+git push #后续提交
 ```
 
 ### 5. 合并分支
