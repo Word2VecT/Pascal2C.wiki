@@ -14,6 +14,12 @@ git pull origin main
 git checkout -b <new-branch-name>  # 创建并切换到新分支，分支名采用 <方法名_名字缩写>，如：symbol_table_tangzinan
 ```
 
+保证你的分支也是最新
+
+```bash
+git pull origin main
+```
+
 ### 3. 开发并提交更改
 
 在新分支上进行开发，完成后提交更改。
